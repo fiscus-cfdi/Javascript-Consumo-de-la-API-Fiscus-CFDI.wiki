@@ -64,7 +64,77 @@
 }
 ```
 
-## Nota de crédito/cargo
+## Nota de crédito
+
+```Javascript
+{
+    "Emisor": {
+        "Rfc": "TCM970625MB1",
+        "Nombre": "TCM970625MB1",
+        "RegimenFiscal": "601"
+    },
+    "Receptor": {
+        "Rfc": "XAXX010101000",
+        "Nombre": "XAXX010101000",
+        "UsoCFDI": "G01"
+    },
+    "Conceptos": {
+        "Concepto": [{
+            "Impuestos": {
+                "Traslados": {
+                    "Traslado": [{
+                        "Base": 110,
+                        "Impuesto": "002",
+                        "TipoFactor": "Tasa",
+                        "TasaOCuota": 0.16,
+                        "Importe": 17.6
+                    }]
+                }
+            },
+            "ClaveProdServ": "01010101",
+            "Cantidad": "1",
+            "ClaveUnidad": "EA",
+            "Unidad": "EA",
+            "Descripcion": "No+existe+en+el+catálogo",
+            "ValorUnitario": "110",
+            "Importe": "110.00"
+        }]
+    },
+    "Impuestos": {
+        "Traslados": {
+            "Traslado": [{
+                "Impuesto": "002",
+                "TipoFactor": "Tasa",
+                "TasaOCuota": 0.16,
+                "Importe": 17.6
+            }]
+        },
+        "TotalImpuestosTrasladados": 17.6
+    },
+    "Version": "3.3",
+    "Folio": 11,
+    "Fecha": "2019-09-05T13:12:28",
+    "Sello": "@",
+    "FormaPago": "01",
+    "NoCertificado": "20001000000300022762",
+    "Certificado": "@",
+    "SubTotal": 110,
+    "Moneda": "MXN",
+    "Total": 127.6,
+    "TipoDeComprobante": "E",
+    "MetodoPago": "PUE",
+    "LugarExpedicion": "64612",
+    "CfdiRelacionados": {
+        "CfdiRelacionado": [{
+            "UUID": "E355EFB7-E168-416E-9985-604B112B16E7"
+        }],
+        "TipoRelacion": "01"
+    },
+    "Complemento": {}
+}
+```
+
+## Nota de cargo
 
 ```Javascript
 {
