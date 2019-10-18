@@ -1,5 +1,35 @@
 # Ejemplos de JSON para timbrar
 
+## Catálogos del SAT
+* RegimenFiscal
+  * xls: http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI.xls
+  * xsd: [http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd](http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd)
+* UsoCFDI: 
+  * xls: http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI.xls
+  * xsd: [http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd](http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd)
+* Impuesto: 
+  * xls: http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI.xls
+  * xsd: [http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd](http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd)
+* ClaveProdServ: 
+  * xls: http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI.xls
+  * xsd: [http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd](http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd)
+* ClaveUnidad: 
+  * xls: http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI.xls
+  * xsd: [http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd](http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd)
+* TipoDeComprobante
+  * xls: http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI.xls
+  * xsd: [http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd](http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd)
+* LugarExpedicion: 
+  * xls: http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI.xls
+  * xsd: [http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd](http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd)
+* MetodoPago: 
+  * xls: http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI.xls
+  * xsd: [http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd](http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd)
+* Moneda: 
+  * xls: http://omawww.sat.gob.mx/tramitesyservicios/Paginas/documentos/catCFDI.xls
+  * xsd: [http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd](http://www.sat.gob.mx/sitio_internet/cfd/catalogos/catCFDI.xsd)
+
+
 ## Factura 3.3
 
 ```Javascript
